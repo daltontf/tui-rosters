@@ -1,0 +1,87 @@
+"NFL", "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams"
+
+# Begin lines with # for comments.
+# CFL (last date 2022) "CFL", "https://site.api.espn.com/apis/site/v2/sports/football/cfl/teams"
+#"UFL", "https://site.api.espn.com/apis/site/v2/sports/football/ufl/teams"
+#"XFL", "https://site.api.espn.com/apis/site/v2/sports/football/xfl/teams"
+
+"MLB", "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/teams"
+#"World Baseball Classic", "https://site.api.espn.com/apis/site/v2/sports/baseball/world-baseball-classic/teams"
+#"Dominican Winter League", "https://site.api.espn.com/apis/site/v2/sports/baseball/dominican-winter-league/teams"
+"NBA", "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
+#"NBA G-League", "https://site.api.espn.com/apis/site/v2/sports/basketball/nba-development/teams"
+#"NBL (AUS)", "https://site.api.espn.com/apis/site/v2/sports/basketball/nbl/teams"
+#"FIBA", "https://site.api.espn.com/apis/site/v2/sports/basketball/fiba/teams"
+"WNBA", "https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams"
+"NHL", "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams"
+
+"MLS", "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams"
+
+"National Lacrosse League","http://site.web.api.espn.com/apis/site/v2/sports/lacrosse/nll/teams"
+"Premier Lacrosse League","http://site.web.api.espn.com/apis/site/v2/sports/lacrosse/pll/teams"
+
+"Major League Rugby","http://site.api.espn.com/apis/site/v2/sports/rugby/289262/teams"
+
+"NCAA Football (FBS)", "http://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams?groups=80"
+#"NCAA Football (FCS)", "http://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams?groups=81"
+#"NCAA Football (DII/DIII)", "http://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams?groups=35"
+"NCAA Men's Basketball", "http://site.web.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=80"
+"NCAA Men's Soccer", "http://site.web.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.m.1/teams"
+"NCAA Men's Hockey", "http://site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/teams"  
+#"NCAA Men's Lacrosse", "http://site.web.api.espn.com/apis/site/v2/sports/lacrosse/mens-college-lacrosse/teams"  
+#"NCAA Men's Water Polo", "http://site.web.api.espn.com/apis/site/v2/sports/water-polo/mens-college-water-polo/teams"  
+"NCAA Baseball", "http://site.api.espn.com/apis/site/v2/sports/baseball/college-baseball/teams" 
+"NCAA Women's Basketball", "http://site.web.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams"
+"NCAA Women's Volleyball", "http://site.web.api.espn.com/apis/site/v2/sports/volleyball/womens-college-volleyball/teams"
+"NCAA Women's Soccer", "http://site.web.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/teams"
+"NCAA Women's Hockey", "http://site.api.espn.com/apis/site/v2/sports/hockey/womens-college-hockey/teams"    
+#"NCAA Women's Field Hockey", "http://site.web.api.espn.com/apis/site/v2/sports/field-hockey/womens-college-field-hockey/teams" 
+#"NCAA Women's Lacrosse", "http://site.web.api.espn.com/apis/site/v2/sports/lacrosse/womens-college-lacrosse/teams" 
+#"NCAA Women's Water Polo", "http://site.web.api.espn.com/apis/site/v2/sports/water-polo/womens-college-water-polo/teams"  
+"NCAA Softball", "http://site.api.espn.com/apis/site/v2/sports/baseball/college-softball/teams"
+"NWSL", "http://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl/teams"
+"USL Championship", "http://site.api.espn.com/apis/site/v2/sports/soccer/usa.usl.1/teams"
+#"U.S. Open Cup", "http://site.api.espn.com/apis/site/v2/sports/soccer/usa.open/teams"
+"Liga MX", "http://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/teams"
+"English Premier League", "http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+"English Championship", "http://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/teams"
+"German Bundesliga", "http://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+"German 2.Bundesliga", "http://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/teams"
+"Italian Serie A", "http://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams" 
+"French Ligue 1", "http://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+"Spanish LALIGA", "http://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+"Portuguese Liga", "http://site.api.espn.com/apis/site/v2/sports/soccer/por.1/teams"
+"Dutch Eredivisie", "http://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/teams"
+"Belgian Pro League", "http://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/teams"
+"Brazilian Serie A", "http://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/teams"
+"Argentine LPF", "http://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/teams"
+"UEFA Champions League", "http://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams"
+"UEFA Europa League", "http://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/teams"
+"FIFA World Cup", "http://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams"
+"FIFA Women's World Cup", "http://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams"
+"UEFA Women's Champions League", "http://site.api.espn.com/apis/site/v2/sports/soccer/uefa.wchampions/teams"
+
+"Australian Football", "http://site.api.espn.com/apis/site/v2/sports/australian-football/afl/teams"
+"National Rugby League (AUS)","http://site.api.espn.com/apis/site/v2/sports/rugby-league/3/teams"
+
+
+# There are a large number of soccer leagues and tournaments. 
+# One query for leagues via 'https://sports.core.api.espn.com/v2/sports/{sport}/leagues'
+# Where sport can be:
+# "australian-football": "Australian Football",
+# "baseball": "Baseball",
+# "basketball": "Basketball",
+# "field-hockey": "Field Hockey",
+# "football": "Football",
+# "hockey": "Hockey",
+# "lacrosse": "Lacrosse",
+# "rugby": "Rugby",
+# "rugby-league": "Rugby League",
+# "soccer": "Soccer",
+# "volleyball": "Volleyball",
+# "water-polo": "Water Polo",
+# 
+# The JSON returns should be a list of leagues (soccer requires pagination with 'page' query parameter)
+# The last part of the $ref before query parameters is the 'slug' for the league. Or one can follow the $href link
+# for the 'slug' field. For example it is 'ger.dfb_pokal' for the "German Cup" and would look like:
+# "German Cup", "http://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/teams"
